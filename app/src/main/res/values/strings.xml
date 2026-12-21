@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">MeshLink</string>
+
+    <!-- Navigation -->
+    <string name="nav_mesh">Mesh</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_relay">Relay</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- General -->
+    <string name="e2ee_badge">E2EE • AES-256-GCM</string>
+    <string name="channel_broadcast_name">Mesh Broadcast</string>
+    <string name="channel_broadcast_subtitle">Encrypted multi-hop local channel</string>
+
+    <!-- Permissions & Radio -->
+    <string name="permission_banner_title">Radio permissions required</string>
+    <string name="permission_banner_body">Grant Nearby Devices access so MeshLink can discover peers over Bluetooth and Wi-Fi Direct without location tracking.</string>
+    <string name="action_grant_permissions">Grant Access</string>
+    <string name="action_start_scan">Start Mesh</string>
+    <string name="action_stop_scan">Pause Mesh</string>
+    <string name="action_refresh_scan">Rescan</string>
+
+    <!-- Mesh Screen -->
+    <string name="mesh_status_online">Mesh Active</string>
+    <string name="mesh_status_idle">Radio Standby</string>
+    <string name="mesh_status_permissions">Needs Access</string>
+    <string name="label_bluetooth">Bluetooth</string>
+    <string name="label_wifi_direct">Wi-Fi Direct</string>
+    <string name="label_gateway_bridge">Internet Bridge</string>
+    <string name="peers_section_title">Nearby &amp; Relayed Peers</string>
+    <string name="empty_peers_title">Listening for MeshLink nodes</string>
+    <string name="empty_peers_body">Open MeshLink on another device nearby with Bluetooth or Wi-Fi Direct enabled to form an encrypted peer-to-peer link. Messages you queue now will relay automatically.</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_input_placeholder">Write an encrypted message…</string>
+    <string name="chat_send_cd">Send encrypted message</string>
+    <string name="chat_empty_title">No encrypted traffic yet</string>
+    <string name="chat_empty_body">Messages sent here are sealed with AES-256-GCM and stored locally until a Bluetooth or Wi-Fi Direct peer enters range to relay them.</string>
+    <string name="chat_bridge_toggle">Tag for Internet Bridge</string>
+
+    <!-- Files Screen -->
+    <string name="files_pick_photo">Share Photo</string>
+    <string name="files_pick_document">Share File</string>
+    <string name="files_empty_title">Encrypted file vault is empty</string>
+    <string name="files_empty_body">Select a photo or document to encrypt into 16 KB AES-256-GCM chunks with SHA-256 verification. Files transfer over Wi-Fi Direct or Bluetooth when a peer connects.</string>
+    <string name="files_open_action">Open</string>
+    <string name="files_share_action">Share</string>
+    <string name="files_delete_action">Delete</string>
+
+    <!-- Relay & Security Screen -->
+    <string name="relay_title">Relay &amp; Security</string>
+    <string name="relay_queue_title">Store-and-Forward Queue</string>
+    <string name="relay_queue_empty">No encrypted packets waiting for relay.</string>
+    <string name="relay_identity_title">Node Identity &amp; Keys</string>
+    <string name="relay_passphrase_title">Mesh Channel Key</string>
+    <string name="relay_self_test_title">Crypto Self-Test</string>
+    <string name="relay_self_test_action">Run ECDH + AES-GCM Check</string>
+    <string name="relay_flush_action">Relay Pending Now</string>
+    <string name="relay_diagnostics_title">Radio Diagnostics</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_inspect_packet">Inspect encrypted envelope</string>
+    <string name="cd_verify_peer">Verify safety number</string>
+    <string name="cd_copy_fingerprint">Copy node fingerprint</string>
+    <string name="cd_send_file">Attach file</string>
+    <string name="cd_theme_toggle">Toggle light or dark theme</string>
+    <string name="cd_hero_banner">MeshLink encrypted network topology illustration</string>
+    <string name="cd_empty_radar">Radar waiting for nearby MeshLink devices</string>
+
+    <!-- QR Trusted Join -->
+    <string name="qr_action_invite">Invite QR</string>
+    <string name="qr_action_scan">Join via QR</string>
+    <string name="qr_sheet_title">Trusted Network Invite</string>
+    <string name="qr_tab_show">Show Invite QR</string>
+    <string name="qr_tab_scan">Scan to Join</string>
+    <string name="qr_expired_label">QR Code Expired</string>
+    <string name="qr_regenerate_action">Generate New QR</string>
+    <string name="qr_camera_permission_title">Camera access needed</string>
+    <string name="qr_camera_permission_body">Allow camera access to scan a peer\'s 2-minute expiring MeshLink QR invite, or import a QR photo instead.</string>
+    <string name="qr_grant_camera">Enable Camera</string>
+    <string name="qr_pick_image">Import QR Photo</string>
+    <string name="qr_paste_code">Paste Invite Code</string>
+    <string name="qr_trusted_only_title">Trusted-Only Mesh</string>
+    <string name="qr_trusted_only_subtitle">Only accept and relay traffic from QR-verified peers</string>
+    <string name="cd_qr_code">Expiring MeshLink invite QR code</string>
+</resources>

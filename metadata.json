@@ -1,0 +1,6 @@
+{
+  "name": "MeshLink",
+  "description": "End-to-end encrypted offline mesh networking app using Bluetooth and Wi-Fi Direct for peer-to-peer messaging, file sharing, and multi-hop relay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
